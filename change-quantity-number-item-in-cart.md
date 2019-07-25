@@ -1,6 +1,6 @@
 url : localhost:8383/api/v1/change-quantity-cart
 
-type : GET
+type : POST
 
 params : { 
       cart_item_id : int ,
