@@ -1,4 +1,4 @@
-url : localhost:8383/api/v1/remmove-cart
+url : localhost:8383/api/v1/remove-cart
 
 type : GET
 
