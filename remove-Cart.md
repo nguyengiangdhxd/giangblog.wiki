@@ -1,6 +1,6 @@
 url : localhost:8383/api/v1/remove-cart
 
-type : GET
+type : POST
 
 params : { cart_id : int }
 
