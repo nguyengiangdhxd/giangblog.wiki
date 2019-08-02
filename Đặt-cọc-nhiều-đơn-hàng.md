@@ -7,8 +7,10 @@ header : { Authorization:Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ
 
 params : {
     order_arr_id: string (7732,8938)
+
     user_address_id:int
-    pass:int
+
+    pass: string
 }
 
 success :
