@@ -1,4 +1,4 @@
-url : https://nhaphang24h.vn/api/v1/comment-cart
+url : https://nhaphang24h.vn/api/v1/cart-item-comment
 
 
 
