@@ -6,7 +6,7 @@ header : { Authorization:Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ
 
 
 
-success :
+`success :
 
 {
     "status": 1,
@@ -32,3 +32,4 @@ fail :
                     'message' => String 
                 ],
 }
+`
