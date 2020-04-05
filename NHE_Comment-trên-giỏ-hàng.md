@@ -1,4 +1,4 @@
-url : https://nhaphangexpress.com/api/combi-order/combi-cart-order
+url : https://nhaphangexpress.com/api/cart/comment-cart
 
 type : POST
 
@@ -6,6 +6,6 @@ header : { Authorization:Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ
 
 params : {
     cart_id : INT ,
-   comment_cart_public : String
+    comment_cart_public : String
 }
 
